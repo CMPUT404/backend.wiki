@@ -1,1 +1,2 @@
-/api/:uuid/timeline
+/api/timeline/:uuid  
+/api/posts:/uuid  
