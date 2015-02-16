@@ -1,8 +1,13 @@
 **Endpoints**  
 **GET**  
-/timeline/:uuid  
-/posts/:uuid  
-/friends/:uuid  
+/author/timeline/:uuid  
+/author/posts/:uuid  
+/author/friends/:uuid  
+/author/followers/:uuid  
+/author/friendrequests/:uuid  
 
 **POST**  
-/post/  
+/author/create/  
+/author/post/create  
+/author/friendrequest/create  
+/author/followrequest/create  
