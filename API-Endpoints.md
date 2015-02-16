@@ -8,7 +8,7 @@
 /author/:uuid
 
 **POST**  
-/author/create/  
+/author/create  
 /author/post/create  
 /author/friendrequest/create  
 /author/followrequest/create  
