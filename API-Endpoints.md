@@ -1,8 +1,8 @@
 **Endpoints**  
-### **GET**  
+##### **GET**  
 /api/timeline/:uuid  
 /api/posts/:uuid  
 /api/friends/:uuid  
 
-### **POST**  
+##### **POST**  
 /api/post/  
