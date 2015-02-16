@@ -13,5 +13,5 @@
 /author/friendrequest/create  
 /author/followrequest/create  
 
-**PUT**
+**PUT**  
 /author/update  
