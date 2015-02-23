@@ -14,4 +14,4 @@
 /author/followrequest/create  
 
 **PUT**  
-/author/update  
+/author/:uuid  
