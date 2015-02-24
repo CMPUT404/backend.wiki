@@ -7,7 +7,7 @@
 /author/followers/:uuid - gets and author's followers.   
 
 **POST**  
-/author/:uuid - potentially creates an author. This will likely change.  
+/author/:uuid - potentially creates an author. This may change.  
 /author/posts/:uuid - creates a new post for a given author.  
 /author/followers/:uuid - follows a given author.  
 
