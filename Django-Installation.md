@@ -1,4 +1,4 @@
-### Requirement (Dependencies)
+### Requirements (Dependencies)
 
 * `pip install -r requirements.txt` within your virtual environment.
 
