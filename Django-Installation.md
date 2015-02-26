@@ -10,7 +10,7 @@
 
 ### Database preperation
 
-* Django's ORM will build the database using the models defined within `model.py` that is contained in each module. In the base directory, run `./manage.py migrate` to create the aforementioned models.
+* Django's ORM will build the database using the models defined within `model.py` that are contained in each module. In the base directory, run `./manage.py migrate` to create the aforementioned models.
 * Whenever a model changes, it is neccessary to migrate the database through `./manage.py makemigrations`. It would be good form to makemigrations after every git pull.
 * If you run into database model problems, you can revert the database with `./manage.py flush`. However, this will only reset the database to the previous `syncdb` command. To fully delete the database and the migrations, run the included `delete.py` file, which will delete migration directories and the database itself. Once completed, run `./manage.py migrate` again.
 
